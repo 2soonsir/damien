@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STORYVERSE | Interactive Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">STORYVERSE<span>.</span></div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="subtitle">EVERY CHOICE HAS A CONSEQUENCE</p>
+
+                <h1>
+                    YOUR STORY.<br>
+                    YOUR CHOICE.
+                </h1>
+
+                <p class="hero-description">
+                    Enter a world where every decision changes
+                    the story. Choose your path and discover
+                    what happens next.
+                </p>
+
+                <a href="#stories" class="hero-button">
+                    EXPLORE STORIES
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- STORY LIBRARY -->
+        <section class="stories" id="stories">
+
+            <div class="section-heading">
+                <p class="subtitle">DISCOVER YOUR NEXT ADVENTURE</p>
+                <h2>STORY LIBRARY</h2>
+            </div>
+
+            <div class="story-container">
+
+                <!-- STORY 1 -->
+                <article class="story-card">
+
+                    <div class="story-cover horror-cover">
+                        <span>HORROR</span>
+                    </div>
+
+                    <div class="story-info">
+                        <h3>The House That Never Sleeps</h3>
+
+                        <p>
+                            A mysterious house holds secrets
+                            that should never be discovered.
+                        </p>
+
+                        <button onclick="startStory('house')">
+                            READ STORY
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- STORY 2 -->
+                <article class="story-card">
+
+                    <div class="story-cover mystery-cover">
+                        <span>MYSTERY</span>
+                    </div>
+
+                    <div class="story-info">
+                        <h3>The Last Train</h3>
+
+                        <p>
+                            A midnight train arrives with
+                            passengers who should not exist.
+                        </p>
+
+                        <button onclick="startStory('train')">
+                            READ STORY
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- STORY 3 -->
+                <article class="story-card">
+
+                    <div class="story-cover thriller-cover">
+                        <span>THRILLER</span>
+                    </div>
+
+                    <div class="story-info">
+                        <h3>Stranger in Room 404</h3>
+
+                        <p>
+                            Someone has entered a hotel room
+                            that was supposed to be empty.
+                        </p>
+
+                        <button onclick="startStory('room404')">
+                            READ STORY
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+
+            <p class="subtitle">ABOUT STORYVERSE</p>
+
+            <h2>NOT JUST A STORY.</h2>
+
+            <p>
+                Every story has multiple possibilities.
+                Your choices decide which path unfolds.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 STORYVERSE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

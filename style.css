@@ -1,0 +1,393 @@
+
+/* =====================================
+   STORYVERSE - MAIN STYLESHEET
+   Version 1.0
+===================================== */
+
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+    --background: #0b0b0d;
+    --surface: #151518;
+    --surface-light: #202024;
+    --gold: #c9a45c;
+    --gold-light: #e3c27d;
+    --text: #f2f0eb;
+    --muted: #99979a;
+    --border: rgba(255,255,255,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   2. NAVIGATION
+===================================== */
+
+header {
+    width: 100%;
+    background: rgba(11,11,13,0.95);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(11,11,13,1) 0%,
+            rgba(11,11,13,0.85) 50%,
+            rgba(11,11,13,0.3) 100%
+        ),
+        linear-gradient(
+            0deg,
+            var(--background),
+            transparent 40%
+        ),
+        url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1800')
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 1;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.05;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: #c1bec0;
+    font-size: 15px;
+    max-width: 470px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   4. BUTTONS
+===================================== */
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--gold);
+    color: #111;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: var(--gold);
+    color: #111;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   5. STORY LIBRARY
+===================================== */
+
+.stories {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 40px;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.story-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(201,164,92,0.5);
+}
+
+.story-cover {
+    height: 230px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.story-cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 20%,
+        rgba(0,0,0,0.8)
+    );
+}
+
+.story-cover span {
+    position: relative;
+    z-index: 1;
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.horror-cover {
+    background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800');
+}
+
+.mystery-cover {
+    background-image: url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800');
+}
+
+.thriller-cover {
+    background-image: url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800');
+}
+
+.story-info {
+    padding: 22px;
+}
+
+.story-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.story-info p {
+    font-size: 13px;
+    color: var(--muted);
+    min-height: 65px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   6. ABOUT SECTION
+===================================== */
+
+.about {
+    text-align: center;
+    padding: 100px 25px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    color: var(--muted);
+    max-width: 550px;
+    margin: auto;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   7. FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   8. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 70px 25px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .stories {
+        padding: 70px 20px;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+    }
+
+    .story-cover {
+        height: 250px;
+    }
+
+    .section-heading h2,
+    .about h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+}
